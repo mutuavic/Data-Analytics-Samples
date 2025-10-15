@@ -2,7 +2,7 @@
 Business data analysis and visualization projects using Excel and Power BI.
 # 📈 Data Analytics Samples  
 
-This repository contains examples of data analytics work — from cleaning datasets to visualizing insights using Excel and Power BI.
+This repository contains examples of data analytics work from cleaning datasets to visualizing insights using Excel and Power BI.
 
 ### 📁 Contents
 - Sales Performance Dashboard (Excel)  
